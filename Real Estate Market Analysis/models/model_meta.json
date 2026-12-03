@@ -1,0 +1,53 @@
+{
+  "best_model": "XGBoost",
+  "features": [
+    "community",
+    "bedrooms",
+    "sqft_median",
+    "area_per_room",
+    "has_metro_access",
+    "momentum_12m"
+  ],
+  "n_samples": 333,
+  "interval_log_q10": -0.3610813257698638,
+  "interval_log_q90": 0.39928354708294234,
+  "oof_metrics_all_data": {
+    "RMSE": 930240.7596045996,
+    "MAE": 629145.9451951951,
+    "R2": 0.7311180362788472,
+    "R2_log": 0.8208527767109276,
+    "MedAPE_pct": 19.03871224165345
+  },
+  "sqft_bounds_by_bedrooms": {
+    "0": {
+      "min": 340.0,
+      "median": 416.0,
+      "max": 714.0
+    },
+    "1": {
+      "min": 552.0,
+      "median": 788.0,
+      "max": 1155.0
+    },
+    "2": {
+      "min": 898.0,
+      "median": 1257.0,
+      "max": 2702.0
+    },
+    "3": {
+      "min": 1183.0,
+      "median": 1870.0,
+      "max": 3723.0
+    },
+    "4": {
+      "min": 1092.0,
+      "median": 2846.0,
+      "max": 4229.0
+    },
+    "5": {
+      "min": 2464.0,
+      "median": 4219.0,
+      "max": 10632.0
+    }
+  }
+}

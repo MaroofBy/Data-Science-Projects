@@ -1,0 +1,109 @@
+{
+  "psf_yoy_by_year": {
+    "2021": 11.8,
+    "2022": 27.5,
+    "2023": 5.9,
+    "2024": 9.0,
+    "2025": 8.1,
+    "2026": 1.2
+  },
+  "transactions_2025": 215386,
+  "offplan_share_overall_pct": 68.3,
+  "top_communities_psf": [
+    {
+      "community": "Palm Jabal Ali",
+      "psf": 3544.0,
+      "n": 388.0
+    },
+    {
+      "community": "Dubai Harbour",
+      "psf": 3530.0,
+      "n": 424.0
+    },
+    {
+      "community": "Meydan Racecourse Community",
+      "psf": 3402.0,
+      "n": 2056.0
+    },
+    {
+      "community": "City Walk",
+      "psf": 3191.0,
+      "n": 694.0
+    },
+    {
+      "community": "Dubai Maritime City",
+      "psf": 3158.0,
+      "n": 2805.0
+    },
+    {
+      "community": "Business Park",
+      "psf": 3124.0,
+      "n": 546.0
+    },
+    {
+      "community": "DMCC-EZ2",
+      "psf": 3009.0,
+      "n": 1710.0
+    },
+    {
+      "community": "Dubai Water Canal",
+      "psf": 2986.0,
+      "n": 428.0
+    }
+  ],
+  "named": [
+    {
+      "community": "DownTown Dubai",
+      "psf": 2935.0,
+      "price": 3287961.0,
+      "n": 2526.0
+    },
+    {
+      "community": "Palm Jumeirah",
+      "psf": 2569.0,
+      "price": 4699976.0,
+      "n": 1028.0
+    },
+    {
+      "community": "Dubai Marina",
+      "psf": 1975.0,
+      "price": 2302283.0,
+      "n": 2019.0
+    },
+    {
+      "community": "Jumeirah Village Circle",
+      "psf": 1506.0,
+      "price": 1110357.0,
+      "n": 11135.0
+    }
+  ],
+  "metro_premium": {
+    "premium_pct": 0.2,
+    "ci_low": -8.5,
+    "ci_high": 10.6,
+    "raw_median_metro": 1873.8,
+    "raw_median_other": 1691.4
+  },
+  "top_yields": [
+    {
+      "name": "Down Town Jabal Ali",
+      "yield_pct": 8.77
+    },
+    {
+      "name": "International Media Production Zone",
+      "yield_pct": 8.67
+    },
+    {
+      "name": "Dubai Investment Park Second",
+      "yield_pct": 8.6
+    },
+    {
+      "name": "International City Phase 1",
+      "yield_pct": 8.19
+    },
+    {
+      "name": "Dubai Studio City",
+      "yield_pct": 8.11
+    }
+  ]
+}

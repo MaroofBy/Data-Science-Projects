@@ -1,0 +1,70 @@
+name,slug,n,price_median,psf_median,psf_yoy,n_yoy,offplan_share,ready_share
+Madinat Al Mataar,madinat-al-mataar,16441,1050000.0,1650.05,3.9,72.0,91.1,8.900000000000006
+Al Barsha South Fourth,al-barsha-south-fourth,11674,1050000.0,1480.9,2.7,-38.6,59.5,40.5
+Wadi Al Safa 5,wadi-al-safa-5,8614,1039563.0,1466.64,6.7,-26.7,83.4,16.599999999999994
+Wadi Al Safa 3,wadi-al-safa-3,8280,921309.0,1502.11,3.7,53.4,81.0,19.0
+Jabal Ali First,jabal-ali-first,7683,1482408.0,1546.62,13.6,7.7,66.0,34.0
+Business Bay,business-bay,7507,2180699.5,2433.29,-0.6,-42.9,54.1,45.9
+Palm Deira,palm-deira,4763,2887378.5,2771.76,18.3,22.7,96.7,3.299999999999997
+Al Yelayiss 1,al-yelayiss-1,4316,2904000.0,1821.93,61.0,-34.9,84.1,15.900000000000006
+Al Khairan First,al-khairan-first,3971,2650000.0,2563.44,6.3,11.8,67.9,32.099999999999994
+Wadi Al Safa 4,wadi-al-safa-4,3943,876000.0,1717.4,-10.4,68.2,98.1,1.9000000000000057
+Al Barshaa South Third,al-barshaa-south-third,3875,939755.0,1576.44,14.1,10.9,63.7,36.3
+Al Barsha South Fifth,al-barsha-south-fifth,3859,1159900.0,1657.0,10.6,-22.1,82.6,17.400000000000006
+Me'Aisem First,meaisem-first,3760,1067592.0,1349.3,1.4,-34.8,60.2,39.8
+Al Hebiah Fifth,al-hebiah-fifth,3756,1325000.0,1721.51,8.5,18.2,64.2,35.8
+Jabal Ali Industrial Second,jabal-ali-industrial-second,3750,758296.0,1670.53,26.9,363.5,95.9,4.099999999999994
+Marsa Dubai,marsa-dubai,3734,2500000.0,2149.34,-15.7,-55.4,19.7,80.3
+Al Hebiah First,al-hebiah-first,3707,1144336.5,1738.09,-8.7,-35.5,80.1,19.900000000000006
+Al Thanyah Fifth,al-thanyah-fifth,3699,2100000.0,2248.05,6.5,-31.7,49.0,51.0
+Al Hebiah Fourth,al-hebiah-fourth,3570,1067280.0,1332.59,12.2,-6.3,56.4,43.6
+Madinat Dubai Almelaheyah,madinat-dubai-almelaheyah,3545,2475396.0,3117.95,7.0,-20.1,98.0,2.0
+Dubai Investment Park Second,dubai-investment-park-second,3317,2654000.0,1587.48,7.1,-42.9,84.5,15.5
+Hadaeq Sheikh Mohammed Bin Rashid,hadaeq-sheikh-mohammed-bin-rashid,2900,2570000.0,2382.91,0.5,-44.0,46.3,53.7
+Al Merkadh,al-merkadh,2832,1470000.0,2046.24,0.3,-23.4,23.5,76.5
+Burj Khalifa,burj-khalifa,2802,2860000.0,2863.22,5.3,-40.4,30.7,69.3
+Nad Al Shiba First,nad-al-shiba-first,2782,1741295.0,3438.11,81.4,107.9,79.7,20.299999999999997
+Al Jadaf,al-jadaf,2655,1421999.5,2017.65,12.7,-4.7,77.6,22.400000000000006
+Bukadra,bukadra,2370,2123797.5,2475.01,1.9,-52.0,99.1,0.9000000000000057
+Dubai Investment Park First,dubai-investment-park-first,2352,1172130.0,1205.77,19.4,398.3,88.1,11.900000000000006
+Al Warsan First,al-warsan-first,2235,523700.0,738.89,17.4,-1.1,33.1,66.9
+Al Barshaa South Second,al-barshaa-south-second,2121,1067058.0,1750.4,6.7,-58.8,91.0,9.0
+Al Yelayiss 2,al-yelayiss-2,2047,1432888.0,1515.74,10.5,-22.5,52.9,47.1
+Nadd Hessa,nadd-hessa,1949,1000000.0,1200.0,-21.3,-49.0,41.3,58.7
+Al Yufrah 1,al-yufrah-1,1855,3616805.0,1588.26,17.0,-46.3,53.0,47.0
+Al Hebiah Third,al-hebiah-third,1822,1297000.0,1697.28,22.8,5.4,51.7,48.3
+Warsan Fourth,warsan-fourth,1661,847158.0,1158.5,13.8,-1.2,65.4,34.599999999999994
+Wadi Al Safa 2,wadi-al-safa-2,1654,1034888.5,1325.67,6.6,-14.3,59.8,40.2
+Al Hebiah Second,al-hebiah-second,1611,690000.0,1485.0,4.3,0.0,66.5,33.5
+Al Satwa,al-satwa,1475,1451250.0,2287.87,11.5,14.2,91.0,9.0
+Madinat Hind 4,madinat-hind-4,1414,1600000.0,1140.05,-3.7,-61.6,4.3,95.7
+Al Wasl,al-wasl,1335,3276000.0,3142.45,1.6,-34.1,71.3,28.700000000000003
+Palm Jumeirah,palm-jumeirah,1255,4700000.0,2580.25,-1.3,-25.2,29.0,71.0
+Al Yelayiss 5,al-yelayiss-5,951,7880888.0,,,,0.0,100.0
+Saih Shuaib 2,saih-shuaib-2,948,675500.0,1422.98,-1.2,1.3,80.9,19.099999999999994
+Wadi Al Safa 7,wadi-al-safa-7,799,1700000.0,1327.69,6.8,-65.6,30.0,70.0
+Al Safouh First,al-safouh-first,764,2369000.0,2417.33,36.1,278.2,91.8,8.200000000000003
+Zaabeel Second,zaabeel-second,763,3700000.0,3145.42,10.3,24.5,84.1,15.900000000000006
+Palm Jabal Ali,palm-jabal-ali,747,7767000.0,3512.41,,16.5,56.6,43.4
+Al Rowaiyah First,al-rowaiyah-first,744,3417149.0,2663.99,,74300.0,27.3,72.7
+Me'Aisem Second,meaisem-second,665,15831888.0,,,-38.0,0.0,100.0
+Saih Shuaib 1,saih-shuaib-1,639,6277500.0,2712.56,,37.1,69.0,31.0
+Ras Al Khor Industrial First,ras-al-khor-industrial-first,595,2186722.0,2345.91,3.8,-27.7,99.0,1.0
+Al Hebiah Sixth,al-hebiah-sixth,580,3650000.0,1714.28,16.1,10.7,20.9,79.1
+Al Thanyah Third,al-thanyah-third,567,2150000.0,1905.8,6.4,-32.1,5.3,94.7
+Al Thanayah Fourth,al-thanayah-fourth,471,4995000.0,1672.25,9.2,-29.6,0.0,100.0
+Um Suqaim Third,um-suqaim-third,455,3496000.0,2793.91,1.6,31.5,65.1,34.900000000000006
+Al Kifaf,al-kifaf,384,2760777.0,2218.86,3.9,-59.0,72.9,27.099999999999994
+Al Thanyah First,al-thanyah-first,328,1622214.0,1500.0,-8.9,-37.3,4.6,95.4
+Jumeirah First,jumeirah-first,327,3850000.0,2916.07,0.2,-5.2,42.2,57.8
+Wadi Al Safa 6,wadi-al-safa-6,270,6947500.0,1446.67,2.3,-22.4,0.0,100.0
+Mirdif,mirdif,222,2120000.0,1254.36,0.6,-24.2,24.8,75.2
+Al Safouh Second,al-safouh-second,212,3803146.0,2558.85,16.2,-56.0,51.9,48.1
+Trade Center Second,trade-center-second,196,10316000.0,3000.48,-34.3,-72.7,84.7,15.299999999999997
+Trade Center First,trade-center-first,160,3584028.5,3511.43,-3.4,-58.1,84.4,15.599999999999994
+Al Goze Fourth,al-goze-fourth,126,900000.0,909.33,15.5,-32.6,0.0,100.0
+Zaabeel First,zaabeel-first,116,3629944.0,2929.83,2.6,-18.3,64.7,35.3
+Jabal Ali,jabal-ali,116,570000.0,966.95,13.7,-82.1,0.0,100.0
+Jumeirah Second,jumeirah-second,113,6500000.0,3716.59,-10.7,-41.8,70.8,29.200000000000003
+Al Barsha First,al-barsha-first,109,2791746.0,1800.0,9.9,0.0,70.6,29.400000000000006
+Hor Al Anz,hor-al-anz,102,2500000.0,,,-1.9,0.0,100.0
