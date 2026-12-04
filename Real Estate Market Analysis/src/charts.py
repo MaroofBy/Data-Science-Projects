@@ -5,7 +5,7 @@ import plotly.graph_objects as go
 import plotly.express as px
 
 PALETTE = {"primary": "#0E7C86", "accent": "#E4572E", "muted": "#9AA5B1", "dark": "#1F2933", "gold": "#C9A227"}
-LAYOUT = dict(template="plotly_white", margin=dict(l=10, r=10, t=50, b=10), font=dict(size=13))
+LAYOUT = dict(template="plotly_white", margin=dict(l=10, r=10, t=60, b=60), font=dict(size=13))
 
 
 def community_summary(bed: pd.DataFrame, min_n: int = 300) -> pd.DataFrame:
@@ -33,7 +33,7 @@ def yearly_growth(my: pd.DataFrame, start=2012) -> go.Figure:
                     line=dict(color=PALETTE["accent"], width=3))
     fig.update_layout(**LAYOUT, title="Dubai median price per sqft & YoY growth",
                       yaxis=dict(title="AED / sqft"), yaxis2=dict(title="YoY %", overlaying="y", side="right", showgrid=False),
-                      legend=dict(orientation="h", y=1.12))
+                      legend=dict(orientation="h", yanchor="top", y=-0.15, xanchor="center", x=0.5))
     return fig
 
 
@@ -47,7 +47,7 @@ def monthly_market(mm: pd.DataFrame) -> go.Figure:
     fig.add_scatter(x=d["month"], y=d["median"], name="Median AED / sqft", line=dict(color=PALETTE["primary"], width=3))
     fig.update_layout(**LAYOUT, title="Monthly market: price per sqft & volume",
                       yaxis=dict(title="AED / sqft"), yaxis2=dict(title="Transactions", overlaying="y", side="right", showgrid=False),
-                      legend=dict(orientation="h", y=1.12))
+                      legend=dict(orientation="h", yanchor="top", y=-0.15, xanchor="center", x=0.5))
     return fig
 
 
@@ -66,7 +66,7 @@ def offplan_by_area(areas: pd.DataFrame, top=15) -> go.Figure:
     fig.add_bar(y=d["name"], x=d["ready_share"], name="Ready", orientation="h", marker_color=PALETTE["primary"])
     fig.add_bar(y=d["name"], x=d["offplan_share"], name="Off-Plan", orientation="h", marker_color=PALETTE["accent"])
     fig.update_layout(**LAYOUT, barmode="stack", title=f"Off-Plan vs Ready in the {top} most-traded areas",
-                      xaxis_title="% of sales", height=520, legend=dict(orientation="h", y=1.08))
+                      xaxis_title="% of sales", height=520, legend=dict(orientation="h", yanchor="top", y=-0.15, xanchor="center", x=0.5))
     return fig
 
 
@@ -135,7 +135,7 @@ def bedroom_mix(mb: pd.DataFrame) -> go.Figure:
     fig.add_scatter(x=d["Type"], y=d["yield_pct"], name="Gross yield %", yaxis="y2", mode="lines+markers",
                     line=dict(color=PALETTE["accent"], width=3))
     fig.update_layout(**LAYOUT, title="Price and rental yield by unit type", yaxis=dict(title="AED"),
-                      yaxis2=dict(title="Yield %", overlaying="y", side="right", showgrid=False), legend=dict(orientation="h", y=1.12))
+                      yaxis2=dict(title="Yield %", overlaying="y", side="right", showgrid=False), legend=dict(orientation="h", yanchor="top", y=-0.15, xanchor="center", x=0.5))
     return fig
 
 
